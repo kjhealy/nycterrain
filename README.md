@@ -1,7 +1,7 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-# nycterrain <img src="man/figures/nycterrain.png" align="right" width="360">
+# nycterrain <img src="man/figures/nycterrain.png" align="right" width="224">
 
 <!-- badges: start -->
 
